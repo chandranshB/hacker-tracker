@@ -6649,8 +6649,48 @@
       "is_otp": false,
       "is_financial": false,
       "category": "carrier"
+    },
+    "1795948558821": {
+      "id": "1795948558821",
+      "sender": "VM-PNBSMS-S",
+      "message": "A/c X0117 debited INR 2400.00 Dt 29-11-26 16:05:51 to YOGENDRA SINGH thru UPI:443837432505.Bal INR 4237.29 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB",
+      "dateTime": "29-11-2026 | 04:05 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1795950154407": {
+      "id": "1795950154407",
+      "sender": "56321",
+      "message": "अब बेफिक्र होकर डाटा का इस्तेमाल करें क्योंकि आप बिना किसी अतिरिक्त शुल्क के 1GB डाटा का लोन ले सकते हैं। डाटा वैधता- 1 दिन। लाभ उठाने के लिए डायल करें *567*3# या i.airtel.in/get_data_loan पर क्लिक करें। अपने अगले डाटा टॉप-अप के साथ 1GB कम पाएं।",
+      "dateTime": "29-11-2026 | 04:32 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "general"
+    },
+    "1795950170844": {
+      "id": "1795950170844",
+      "sender": "AW-AIRTEL-S",
+      "message": "50% ALERT: आपके डेली हाई स्पीड डाटा लिमिट के लिए। पाएं 3GB/दिन 3 दिनों के लिए सिर्फ़ रु39 में। अभी रीचार्ज करें i.airtel.in/dtpck-pre",
+      "dateTime": "29-11-2026 | 04:32 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "carrier"
+    },
+    "1795952862240": {
+      "id": "1795952862240",
+      "sender": "AW-650025-P",
+      "message": "Get up to 2x faster speeds with Fast Lane Tech, Unlimited 4G + 5G data, 20+ OTTs & 5 days of FREE International Roaming every year. That's the Postpaid advantage. Plans start at Rs.499 + taxes. Upgrade now: https://i.airtel.in/exhaust50_2",
+      "dateTime": "29-11-2026 | 05:17 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "carrier"
     }
   },
-  "count": 665,
-  "last_updated": "2026-11-29T09:38:41.158981+00:00"
+  "count": 669,
+  "last_updated": "2026-11-29T18:23:51.538601+00:00"
 }
