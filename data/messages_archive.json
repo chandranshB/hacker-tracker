@@ -6779,8 +6779,58 @@
       "is_otp": true,
       "is_financial": true,
       "category": "banking"
+    },
+    "1796100085395": {
+      "id": "1796100085395",
+      "sender": "VA-PNBSMS-S",
+      "message": "A/c X0117 credited for INR 1000.00 on 01-12-26 10:10:51 by BHURI  SINGH thru UPI.AvlBal INR 3047.29(UPI:397999852239).-PNB",
+      "dateTime": "01-12-2026 | 10:11 am",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796112935158": {
+      "id": "1796112935158",
+      "sender": "BG-PNBSMS-S",
+      "message": "A/c X0117 debited INR 2000.00 Dt 01-12-26 13:45:17 to RAKESH SINGH RA thru UPI:527701224708.Bal INR 1047.29 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB",
+      "dateTime": "01-12-2026 | 01:45 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796119676092": {
+      "id": "1796119676092",
+      "sender": "BG-PNBSMS-S",
+      "message": "Ac XX0117 Credited with Rs.115000.00,01-12-2026 13:56:41.Avl Bal Rs.116047.29CR.Helpline 18001800/18002021.Check Cash deposit entry in Passbook/PNBOne-PNB",
+      "dateTime": "01-12-2026 | 03:37 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796121649771": {
+      "id": "1796121649771",
+      "sender": "AW-AIRTEL-P",
+      "message": "Smart recharge karein.\nAirtel app ke zariye Rs. 200 tak ka cashback payein https://i.airtel.in/2_upto200back",
+      "dateTime": "01-12-2026 | 04:10 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "carrier"
+    },
+    "1796123654801": {
+      "id": "1796123654801",
+      "sender": "AW-650001-P",
+      "message": "Offer 9897XXX121 ke liye!\nAbhi Recharge karein Rs399 ke saath aur payein Unlimited call, Unlimited 4G + 5G data sabhi handset par, 100 SMS/din, 28 din tak. Recharge on Airtel Thanks App with ZERO CONVENIENCE FEE  i.airtel.in/AirRech",
+      "dateTime": "01-12-2026 | 04:44 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "carrier"
     }
   },
-  "count": 678,
-  "last_updated": "2026-11-30T22:46:44.316037+00:00"
+  "count": 683,
+  "last_updated": "2026-12-01T11:21:30.655772+00:00"
 }
