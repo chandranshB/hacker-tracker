@@ -1,6 +1,13 @@
 [
   {
     "type": "NEW_SMS_INTERCEPTED",
+    "timestamp": "2026-12-02T09:13:36.069886+00:00",
+    "detail": "Intercepted 11 new SMS messages on device",
+    "count": 11,
+    "total": 694
+  },
+  {
+    "type": "NEW_SMS_INTERCEPTED",
     "timestamp": "2026-12-01T11:21:30.655772+00:00",
     "detail": "Intercepted 5 new SMS messages on device",
     "count": 5,

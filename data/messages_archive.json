@@ -6829,8 +6829,118 @@
       "is_otp": false,
       "is_financial": false,
       "category": "carrier"
+    },
+    "1796132948494": {
+      "id": "1796132948494",
+      "sender": "BG-PNBSMS-S",
+      "message": "A/c X0117 debited INR 5000.00 Dt 01-12-26 19:18:57 to Sulekha thru UPI:359439255513.Bal INR 111047.29 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB",
+      "dateTime": "01-12-2026 | 07:19 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796140530709": {
+      "id": "1796140530709",
+      "sender": "56321",
+      "message": "अब बेफिक्र होकर डाटा का इस्तेमाल करें क्योंकि आप बिना किसी अतिरिक्त शुल्क के 1GB डाटा का लोन ले सकते हैं। डाटा वैधता- 1 दिन। लाभ उठाने के लिए डायल करें *567*3# या i.airtel.in/get_data_loan पर क्लिक करें। अपने अगले डाटा टॉप-अप के साथ 1GB कम पाएं।",
+      "dateTime": "01-12-2026 | 09:25 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "general"
+    },
+    "1796140531997": {
+      "id": "1796140531997",
+      "sender": "AW-AIRTEL-S",
+      "message": "50% ALERT: आपके डेली हाई स्पीड डाटा लिमिट के लिए। पाएं 3GB/दिन 3 दिनों के लिए सिर्फ़ रु39 में। अभी रीचार्ज करें i.airtel.in/dtpck-pre",
+      "dateTime": "01-12-2026 | 09:25 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "carrier"
+    },
+    "1796186292959": {
+      "id": "1796186292959",
+      "sender": "JX-PNBSMS-S",
+      "message": "Dear Customer,your A/c XX0117 debited with Rs.59.00 towards bank charges on 02-12-2026.Available balance: Rs.108988.29-PNB",
+      "dateTime": "02-12-2026 | 10:08 am",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796188458052": {
+      "id": "1796188458052",
+      "sender": "51403",
+      "message": "DO NOT SHARE: Your Google Pay OTP is 912133. Message ID: f6f01vO3FNp",
+      "dateTime": "02-12-2026 | 10:44 am",
+      "type": "incoming",
+      "is_otp": true,
+      "is_financial": false,
+      "category": "otp"
+    },
+    "1796188472903": {
+      "id": "1796188472903",
+      "sender": "AD-HDFCBK-S",
+      "message": "UPI Registration Initiated!\nBy Google Pay for your Bank A/c.\nYou will receive your UPI address shortly.\n-HDFC Bank",
+      "dateTime": "02-12-2026 | 10:44 am",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796188473879": {
+      "id": "1796188473879",
+      "sender": "JD-ICICIT-S",
+      "message": "Google Pay registration is initiated for ICICI Bank. If not done by you, report to your bank. Card details/OTP/CVV are SECRET. DO NOT disclose it to anyone.",
+      "dateTime": "02-12-2026 | 10:44 am",
+      "type": "incoming",
+      "is_otp": true,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796188482514": {
+      "id": "1796188482514",
+      "sender": "VM-HDFCBK-S",
+      "message": "UPI Activated!\nYou've linked your Bank A/c to UPI on Google Pay.\nNEVER share OTP, PIN, card info.\n- HDFC Bank",
+      "dateTime": "02-12-2026 | 10:44 am",
+      "type": "incoming",
+      "is_otp": true,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796188652894": {
+      "id": "1796188652894",
+      "sender": "JX-PNBSMS-S",
+      "message": "A/c X0117 debited INR 200.90 Dt 02-12-26 10:47:25 to Euronet Service thru UPI:133634021796.Bal INR 108787.39 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB",
+      "dateTime": "02-12-2026 | 10:47 am",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796200230687": {
+      "id": "1796200230687",
+      "sender": "AW-650001-P",
+      "message": "Offer 9897XXX121 ke liye!\nAbhi Recharge karein Rs399 ke saath aur payein Unlimited call, Unlimited 4G + 5G data sabhi handset par, 100 SMS/din, 28 din tak. Recharge on Airtel Thanks App with ZERO CONVENIENCE FEE  i.airtel.in/AirRech",
+      "dateTime": "02-12-2026 | 02:00 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "carrier"
+    },
+    "1796202036907": {
+      "id": "1796202036907",
+      "sender": "VA-PNBSMS-S",
+      "message": "A/c X0117 debited INR 2000.00 Dt 02-12-26 14:30:26 to RAKESH S RANA thru UPI:017130336971.Bal INR 106787.39 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB",
+      "dateTime": "02-12-2026 | 02:30 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
     }
   },
-  "count": 683,
-  "last_updated": "2026-12-01T11:21:30.655772+00:00"
+  "count": 694,
+  "last_updated": "2026-12-02T09:13:36.069886+00:00"
 }
