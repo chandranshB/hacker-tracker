@@ -1,11 +1,11 @@
 {
   "device_id": "03e768e104ef026d",
-  "last_tracked_utc": "2026-12-04T07:28:01.811990+00:00",
-  "last_tracked_display": "2026-12-04 07:28:01 UTC",
+  "last_tracked_utc": "2026-12-04T16:15:22.191004+00:00",
+  "last_tracked_display": "2026-12-04 16:15:22 UTC",
   "is_online": false,
   "battery": {
-    "raw": "61%",
-    "percentage": 61
+    "raw": "40%",
+    "percentage": 40
   },
   "network": {
     "ip_address": "106.211.47.194",
@@ -47,17 +47,17 @@
     }
   },
   "messaging_summary": {
-    "total_messages": 713,
-    "new_in_this_run": 5,
-    "latest_message_id": "1796362924132",
-    "latest_message_time": "04-12-2026 | 11:12 am",
+    "total_messages": 714,
+    "new_in_this_run": 1,
+    "latest_message_id": "1796375033340",
+    "latest_message_time": "04-12-2026 | 02:33 pm",
     "financial_count": 270,
     "otp_count": 80
   },
   "raw": {
     "client": {
       "androidV": "15",
-      "battery": "61%",
+      "battery": "40%",
       "cpu_arch": "arm64-v8a",
       "currentForwarding": {
         "sms": {

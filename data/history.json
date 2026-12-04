@@ -988,5 +988,16 @@
     "liveness_ping": "ping_magic_scan",
     "liveness_pong": "pong",
     "command": "forward status"
+  },
+  {
+    "timestamp": "2026-12-04T16:15:22.191004+00:00",
+    "battery_pct": 40,
+    "battery_raw": "40%",
+    "ip": "106.211.47.194",
+    "status": false,
+    "msg_count": 714,
+    "liveness_ping": "ping_magic_scan",
+    "liveness_pong": "pong",
+    "command": "forward status"
   }
 ]

@@ -7129,8 +7129,18 @@
       "is_otp": false,
       "is_financial": true,
       "category": "banking"
+    },
+    "1796375033340": {
+      "id": "1796375033340",
+      "sender": "AW-650001-P",
+      "message": "Offer 9897XXX121 ke liye!\nAbhi Recharge karein Rs399 ke saath aur payein Unlimited call, Unlimited 4G + 5G data sabhi handset par, 100 SMS/din, 28 din tak. Recharge on Airtel Thanks App with ZERO CONVENIENCE FEE  i.airtel.in/AirRech",
+      "dateTime": "04-12-2026 | 02:33 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "carrier"
     }
   },
-  "count": 713,
-  "last_updated": "2026-12-04T07:28:01.811990+00:00"
+  "count": 714,
+  "last_updated": "2026-12-04T16:15:22.191004+00:00"
 }
