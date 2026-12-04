@@ -7139,8 +7139,28 @@
       "is_otp": false,
       "is_financial": false,
       "category": "carrier"
+    },
+    "1796404645093": {
+      "id": "1796404645093",
+      "sender": "AW-AIRTEL-S",
+      "message": "50% ALERT: आपके डेली हाई स्पीड डाटा लिमिट के लिए। पाएं 3GB/दिन 3 दिनों के लिए सिर्फ़ रु39 में। अभी रीचार्ज करें i.airtel.in/dtpck-pre",
+      "dateTime": "04-12-2026 | 10:47 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "carrier"
+    },
+    "1796404645457": {
+      "id": "1796404645457",
+      "sender": "56321",
+      "message": "अब बेफिक्र होकर डाटा का इस्तेमाल करें क्योंकि आप बिना किसी अतिरिक्त शुल्क के 1GB डाटा का लोन ले सकते हैं। डाटा वैधता- 1 दिन। लाभ उठाने के लिए डायल करें *567*3# या i.airtel.in/get_data_loan पर क्लिक करें। अपने अगले डाटा टॉप-अप के साथ 1GB कम पाएं।",
+      "dateTime": "04-12-2026 | 10:47 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "general"
     }
   },
-  "count": 714,
-  "last_updated": "2026-12-04T16:15:22.191004+00:00"
+  "count": 716,
+  "last_updated": "2026-12-04T23:23:44.620403+00:00"
 }
