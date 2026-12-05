@@ -7209,8 +7209,58 @@
       "is_otp": false,
       "is_financial": true,
       "category": "banking"
+    },
+    "1796483113342": {
+      "id": "1796483113342",
+      "sender": "VM-PNBSMS-S",
+      "message": "A/c X0117 debited INR 2000.00 Dt 05-12-26 20:34:58 to Mr  Ravi Gopich thru UPI:130050492207.Bal INR 34640.39 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB",
+      "dateTime": "05-12-2026 | 08:35 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796483740535": {
+      "id": "1796483740535",
+      "sender": "VA-PNBSMS-S",
+      "message": "A/c X0117 debited INR 2000.00 Dt 05-12-26 20:45:32 to RAKESH SINGH RA thru UPI:878552296812.Bal INR 32640.39 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB",
+      "dateTime": "05-12-2026 | 08:45 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796486575727": {
+      "id": "1796486575727",
+      "sender": "56321",
+      "message": "अब बेफिक्र होकर डाटा का इस्तेमाल करें क्योंकि आप बिना किसी अतिरिक्त शुल्क के 1GB डाटा का लोन ले सकते हैं। डाटा वैधता- 1 दिन। लाभ उठाने के लिए डायल करें *567*3# या i.airtel.in/get_data_loan पर क्लिक करें। अपने अगले डाटा टॉप-अप के साथ 1GB कम पाएं।",
+      "dateTime": "05-12-2026 | 09:32 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "general"
+    },
+    "1796486577924": {
+      "id": "1796486577924",
+      "sender": "AW-AIRTEL-S",
+      "message": "50% ALERT: आपके डेली हाई स्पीड डाटा लिमिट के लिए। पाएं 3GB/दिन 3 दिनों के लिए सिर्फ़ रु39 में। अभी रीचार्ज करें i.airtel.in/dtpck-pre",
+      "dateTime": "05-12-2026 | 09:32 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "carrier"
+    },
+    "1796489469928": {
+      "id": "1796489469928",
+      "sender": "AD-SBIUPI-S",
+      "message": "Dear User, Your registration for UPI (YONO SBI) has started. Report it to us or your bank in case it is not you. Never share card details/OTP. -SBI",
+      "dateTime": "05-12-2026 | 10:21 pm",
+      "type": "incoming",
+      "is_otp": true,
+      "is_financial": true,
+      "category": "banking"
     }
   },
-  "count": 721,
-  "last_updated": "2026-12-05T13:55:20.972343+00:00"
+  "count": 726,
+  "last_updated": "2026-12-05T21:38:34.291016+00:00"
 }
