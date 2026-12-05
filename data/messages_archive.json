@@ -7159,8 +7159,18 @@
       "is_otp": false,
       "is_financial": false,
       "category": "general"
+    },
+    "1796442642385": {
+      "id": "1796442642385",
+      "sender": "VA-PNBSMS-S",
+      "message": "A/c X0117 debited INR 300.00 Dt 05-12-26 09:20:33 to Sulekha thru UPI:667384673285.Bal INR 4565.39 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB",
+      "dateTime": "05-12-2026 | 09:20 am",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
     }
   },
-  "count": 716,
-  "last_updated": "2026-12-04T23:23:44.620403+00:00"
+  "count": 717,
+  "last_updated": "2026-12-05T04:33:52.190426+00:00"
 }
