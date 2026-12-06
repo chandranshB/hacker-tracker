@@ -7319,8 +7319,38 @@
       "is_otp": false,
       "is_financial": false,
       "category": "general"
+    },
+    "1796558835867": {
+      "id": "1796558835867",
+      "sender": "VM-PNBSMS-S",
+      "message": "A/c X0117 debited INR 2000.00 Dt 06-12-26 17:37:05 to Mr  Ravi Gopich thru UPI:535801683209.Bal INR 30640.39 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB",
+      "dateTime": "06-12-2026 | 05:37 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796567789705": {
+      "id": "1796567789705",
+      "sender": "BG-PNBSMS-S",
+      "message": "A/c X0117 debited INR 2000.00 Dt 06-12-26 20:06:19 to RAKESH SINGH RA thru UPI:040504972610.Bal INR 28640.39 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB",
+      "dateTime": "06-12-2026 | 08:06 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
+    },
+    "1796573299282": {
+      "id": "1796573299282",
+      "sender": "BG-PNBSMS-S",
+      "message": "A/c X0117 debited INR 2000.00 Dt 06-12-26 21:38:08 to RAKESH SINGH RA thru UPI:708654711692.Bal INR 26640.39 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB",
+      "dateTime": "06-12-2026 | 09:38 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": true,
+      "category": "banking"
     }
   },
-  "count": 732,
-  "last_updated": "2026-12-06T11:08:51.234829+00:00"
+  "count": 735,
+  "last_updated": "2026-12-06T19:25:40.882384+00:00"
 }
