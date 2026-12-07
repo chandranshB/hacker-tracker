@@ -7349,8 +7349,68 @@
       "is_otp": false,
       "is_financial": true,
       "category": "banking"
+    },
+    "1796617976598": {
+      "id": "1796617976598",
+      "sender": "JX-ADHAAR-T",
+      "message": "744428 is OTP (valid for 10 mins). To enhance security, lock biometrics using Aadhaar app/SMS Service/uidai.gov.in -UIDAI",
+      "dateTime": "07-12-2026 | 10:02 am",
+      "type": "incoming",
+      "is_otp": true,
+      "is_financial": false,
+      "category": "otp"
+    },
+    "1796617979825": {
+      "id": "1796617979825",
+      "sender": "JD-ADHAAR-T",
+      "message": "406656 is OTP for Aadhaar (XX3925) (valid for 10 mins) at UIDAI Internal. Use Aadhaar app/myaadhaar.uidai.gov.in to avail Aadhaar services -UIDAI",
+      "dateTime": "07-12-2026 | 10:02 am",
+      "type": "incoming",
+      "is_otp": true,
+      "is_financial": false,
+      "category": "otp"
+    },
+    "1796626449661": {
+      "id": "1796626449661",
+      "sender": "JD-ADHAAR-T",
+      "message": "237978 is OTP (valid for 10 mins). Generate 16 Digit VID for Aadhaar Auth. visit uidai.gov.in -UIDAI",
+      "dateTime": "07-12-2026 | 12:24 pm",
+      "type": "incoming",
+      "is_otp": true,
+      "is_financial": false,
+      "category": "otp"
+    },
+    "1796626455386": {
+      "id": "1796626455386",
+      "sender": "JX-ADHAAR-S",
+      "message": "227797 is OTP for Aadhaar (XX3925) (valid for 10 mins) at UIDAI Internal. Use Aadhaaar Lock/Unlock service to secure Aadhaar Auth. visit uidai.gov.in -UIDAI",
+      "dateTime": "07-12-2026 | 12:24 pm",
+      "type": "incoming",
+      "is_otp": true,
+      "is_financial": false,
+      "category": "otp"
+    },
+    "1796634650755": {
+      "id": "1796634650755",
+      "sender": "JX-ADHAAR-S",
+      "message": "Dear Resident, S145364999877020251229135833 is your Enrolment Id. UIDAI",
+      "dateTime": "07-12-2026 | 02:40 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "general"
+    },
+    "1796635241845": {
+      "id": "1796635241845",
+      "sender": "JX-ADHAAR-S",
+      "message": "Dear Resident, S145364999877020251229135833 is your Enrolment Id. UIDAI",
+      "dateTime": "07-12-2026 | 02:50 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "general"
     }
   },
-  "count": 735,
-  "last_updated": "2026-12-07T01:21:40.691087+00:00"
+  "count": 741,
+  "last_updated": "2026-12-07T10:12:40.503328+00:00"
 }
