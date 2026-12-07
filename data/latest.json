@@ -1,11 +1,11 @@
 {
   "device_id": "03e768e104ef026d",
-  "last_tracked_utc": "2026-12-07T10:12:40.503328+00:00",
-  "last_tracked_display": "2026-12-07 10:12:40 UTC",
-  "is_online": true,
+  "last_tracked_utc": "2026-12-07T23:55:06.961654+00:00",
+  "last_tracked_display": "2026-12-07 23:55:06 UTC",
+  "is_online": false,
   "battery": {
-    "raw": "86%",
-    "percentage": 86
+    "raw": "50%",
+    "percentage": 50
   },
   "network": {
     "ip_address": "106.211.47.194",
@@ -41,19 +41,19 @@
     }
   },
   "messaging_summary": {
-    "total_messages": 741,
-    "new_in_this_run": 6,
-    "latest_message_id": "1796635241845",
-    "latest_message_time": "07-12-2026 | 02:50 pm",
-    "financial_count": 279,
-    "otp_count": 88
+    "total_messages": 774,
+    "new_in_this_run": 33,
+    "latest_message_id": "1796660023034",
+    "latest_message_time": "07-12-2026 | 09:43 pm",
+    "financial_count": 281,
+    "otp_count": 107
   },
   "raw": {
     "client": {
       "android": "@allindiasms_bot",
       "androidName": "@allindiasms_bot",
       "androidV": "15",
-      "battery": "86%",
+      "battery": "50%",
       "brand": "@allindiasms_bot",
       "carrier": "@allindiasms_bot",
       "cpu_arch": "arm64-v8a",
@@ -103,7 +103,7 @@
           "simSlotIndex": "0"
         }
       ],
-      "status": true,
+      "status": false,
       "storage": "104GB",
       "title": "@allindiasms_bot",
       "version": "@allindiasms_bot",
