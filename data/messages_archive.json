@@ -7739,8 +7739,28 @@
       "is_otp": true,
       "is_financial": true,
       "category": "otp"
+    },
+    "1796715625734": {
+      "id": "1796715625734",
+      "sender": "VM-HMDLFS-S",
+      "message": "Your Mint Money OTP is 736088. OTP is valid for 10 mins. Do not share it with anyone - HT Media Limited sAhkfAstoCS",
+      "dateTime": "08-12-2026 | 01:10 pm",
+      "type": "incoming",
+      "is_otp": true,
+      "is_financial": false,
+      "category": "otp"
+    },
+    "1796715646903": {
+      "id": "1796715646903",
+      "sender": "JX-CRIFHM-S",
+      "message": "Your CRIF Credit Report CCR261208CR859649876 is generated through HT DIGITAL STREA with your consent.This is a soft inquiry & doesn't impact your credit score. If you need any further information, please reach out to crifcare@crifhighmark.com",
+      "dateTime": "08-12-2026 | 01:10 pm",
+      "type": "incoming",
+      "is_otp": false,
+      "is_financial": false,
+      "category": "general"
     }
   },
-  "count": 774,
-  "last_updated": "2026-12-07T23:55:06.961654+00:00"
+  "count": 776,
+  "last_updated": "2026-12-08T08:58:37.782787+00:00"
 }
