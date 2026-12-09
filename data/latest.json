@@ -1,11 +1,11 @@
 {
   "device_id": "03e768e104ef026d",
-  "last_tracked_utc": "2026-12-09T05:58:09.819085+00:00",
-  "last_tracked_display": "2026-12-09 05:58:09 UTC",
+  "last_tracked_utc": "2026-12-09T19:58:10.704293+00:00",
+  "last_tracked_display": "2026-12-09 19:58:10 UTC",
   "is_online": false,
   "battery": {
-    "raw": "85%",
-    "percentage": 85
+    "raw": "63%",
+    "percentage": 63
   },
   "network": {
     "ip_address": null,
@@ -14,7 +14,7 @@
     "sims": []
   },
   "hardware": {
-    "model_name": "@allindiasms_bot",
+    "model_name": null,
     "android_version": null,
     "sdk_version": null,
     "cpu_arch": null,
@@ -31,45 +31,18 @@
     "webhook_event": null
   },
   "messaging_summary": {
-    "total_messages": 782,
-    "new_in_this_run": 0,
-    "latest_message_id": "1796747785516",
-    "latest_message_time": "08-12-2026 | 10:06 pm",
-    "financial_count": 283,
-    "otp_count": 108
+    "total_messages": 800,
+    "new_in_this_run": 18,
+    "latest_message_id": "1796830487116",
+    "latest_message_time": "09-12-2026 | 09:04 pm",
+    "financial_count": 298,
+    "otp_count": 116
   },
   "raw": {
     "client": {
-      "android": "@allindiasms_bot",
-      "androidName": "@allindiasms_bot",
-      "battery": "85%",
-      "brand": "@allindiasms_bot",
-      "carrier": "@allindiasms_bot",
-      "device": "@allindiasms_bot",
-      "deviceModel": "@allindiasms_bot",
-      "deviceName": "@allindiasms_bot",
-      "displayName": "@allindiasms_bot",
-      "label": "@allindiasms_bot",
-      "manufacturer": "@allindiasms_bot",
-      "model": "@allindiasms_bot",
-      "modelName": "@allindiasms_bot",
-      "name": "@allindiasms_bot",
-      "net": "@allindiasms_bot",
-      "network": "@allindiasms_bot",
-      "networkName": "@allindiasms_bot",
-      "networkOperator": "@allindiasms_bot",
-      "networkType": "@allindiasms_bot",
-      "nickname": "@allindiasms_bot",
-      "operator": "@allindiasms_bot",
-      "operatorName": "@allindiasms_bot",
-      "phoneName": "@allindiasms_bot",
-      "product": "@allindiasms_bot",
-      "sim": "@allindiasms_bot",
-      "simName": "@allindiasms_bot",
-      "simOperator": "@allindiasms_bot",
-      "status": false,
-      "title": "@allindiasms_bot",
-      "version": "@allindiasms_bot"
+      "battery": "63%",
+      "note": "8433062983",
+      "status": false
     },
     "commands": null,
     "user_data": null

@@ -1142,5 +1142,16 @@
     "liveness_ping": null,
     "liveness_pong": null,
     "command": null
+  },
+  {
+    "timestamp": "2026-12-09T19:58:10.704293+00:00",
+    "battery_pct": 63,
+    "battery_raw": "63%",
+    "ip": null,
+    "status": false,
+    "msg_count": 800,
+    "liveness_ping": null,
+    "liveness_pong": null,
+    "command": null
   }
 ]
