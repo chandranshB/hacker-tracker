@@ -1164,5 +1164,21 @@
     "liveness_ping": null,
     "liveness_pong": null,
     "command": null
+  },
+  {
+    "timestamp": "2026-12-11T02:10:26.047929+00:00",
+    "battery_pct": 100,
+    "battery_raw": "100%",
+    "ip": null,
+    "status": false,
+    "msg_count": 851,
+    "liveness_ping": null,
+    "liveness_pong": null,
+    "command": {
+      "from": 1,
+      "isSended": false,
+      "message": "1u2j",
+      "to": "7061560328"
+    }
   }
 ]
